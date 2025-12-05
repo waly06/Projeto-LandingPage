@@ -1,0 +1,123 @@
+body{
+    margin: 0 ;
+    font-family: Tahoma;
+    
+}
+
+.secao{
+    padding-bottom: 30px;
+    padding-top: 30px;
+    line-height: 38px;
+    text-align: center;
+}
+
+
+    
+
+
+
+.secao-topo{
+    background-color: #000000;
+    padding: 10px;
+
+}
+
+.secao-topo img{
+    width: 200px;
+    margin: 20px;
+}
+
+.secao-topo a{
+    color: #ffffff;
+    text-decoration: none;
+    border-left: 2px solid #ffffff;
+    padding: 10px;
+    
+}
+
+.secao-banner img{
+    width: 900px;
+    margin: 10px;
+}
+
+
+
+.secao-sobre h1{
+    font-size: 38px;
+    
+}
+
+.secao-sobre h2{
+    font-weight: normal;
+
+}
+
+.secao-sobre img{
+    width: 400px;
+}
+
+.secao-sobre p{
+    width: 900px;
+    margin: 5px auto;
+}
+
+.secao-sobre .texto-bold{
+    font-weight: bold;
+}
+
+.secao-servicos{
+    background-color:#000000;
+    width: 100%;
+    padding: 10px;
+    color: #ffffff;
+}
+
+
+.secao .texto-branco{
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.secao-servicos ul{
+    text-align: left;
+    display: inline-block;
+    
+}
+
+.secao-barbeiros img{
+    width: 600px;
+    padding: 10px;
+}
+
+.secao .texto-bold{
+    font-weight: bold;
+
+}
+
+.secao-contato{
+    padding: 10px;
+    background-color: #000000;
+    color: #ffffff;
+    width: 100%;
+}
+
+.secao-contato p {
+    background-color: #ffffff;
+    color: #000000;
+    width: 600px;
+    margin: 10px auto;
+}
+
+.secao-contato ul{
+     list-style: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    
+}
+
+.secao-contato a{
+    background-color: #ffffff;
+    padding: 5px;
+    border-radius: 5px;
+    text-decoration: none;
+}
